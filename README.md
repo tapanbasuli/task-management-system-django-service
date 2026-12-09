@@ -16,7 +16,7 @@ Dedicated **Django + Django REST Framework** microservice that shares the MySQL 
    ```bash
    cp .env.example .env
    ```
-   Update `.env` with the shared MySQL database credentials (`DB_NAME=task_management`).
+   Update `.env` with the shared MySQL database credentials (`DB_NAME=task_management_system`).
 3. Run the overdue sync management command (can be scheduled via cron):
    ```bash
    python manage.py mark_overdue_tasks
@@ -37,3 +37,4 @@ Dedicated **Django + Django REST Framework** microservice that shares the MySQL 
 ```bash
 python manage.py test
 ```
+
